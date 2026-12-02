@@ -2,46 +2,6 @@ main p {
   margin-bottom: 1.25rem;
 }
 
-/* underline fallback when the animation doesn't run (no JS / reduced motion) */
-nav[aria-label="Primary links"] a:not(.chr-hover) {
-  text-decoration: underline;
-}
-
-/* nav character-roll animation */
-.chr-hover {
-  display: inline-flex;
-  position: relative;
-  text-decoration: none;
-}
-
-/* one continuous underline on the link, instead of per-character */
-.chr-hover::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0.32em;
-  height: 1px;
-  background: currentColor;
-}
-
-.ch-wrap {
-  position: relative;
-  overflow: hidden;
-  display: inline-block;
-}
-
-.ch-top,
-.ch-bot {
-  display: block;
-}
-
-.ch-bot {
-  position: absolute;
-  top: 100%;
-  left: 0;
-}
-
 .noto-sans-tamil-400-normal {
     font-family: "Noto Sans Tamil", sans-serif;
     font-optical-sizing: auto;
