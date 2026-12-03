@@ -3,5 +3,7 @@ description: Personal site & blog
 url: "https://kingofsunnyvale.com"   # ← CNAME
 baseurl: ""                          # site served from repo root
 markdown: kramdown
+plugins:
+  - jekyll-redirect-from
 permalink: /blog/:title/             # pretty post URLs
-timezone: America/Los_Angeles        # adjust if needed 
+timezone: America/Los_Angeles        # adjust if needed

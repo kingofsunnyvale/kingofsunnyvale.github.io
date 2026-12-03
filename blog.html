@@ -6,8 +6,9 @@ permalink: /blog/
 
 <ul class="space-y-6">
   {% for post in site.posts %}
+    {% assign local_url = post.url | relative_url %}
     <li>
-      <a href="{{ post.url | relative_url }}"
+      <a href="{{ post.redirect_to | default: local_url | escape }}"
          class="underline hover:text-blue-600 text-xl font-medium">
         {{ post.title }}
       </a><br>
