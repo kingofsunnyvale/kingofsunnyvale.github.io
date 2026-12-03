@@ -10,9 +10,9 @@ permalink: /blog/
       <a href="{{ post.url | relative_url }}"
          class="underline hover:text-blue-600 text-xl font-medium">
         {{ post.title }}
-      </a>
+      </a><br>
       <span class="text-gray-500 text-sm">
-        — {{ post.date | date: "%B %-d, %Y" }}
+        {{ post.date | date: "%B %-d, %Y" }}
       </span>
     </li>
   {% endfor %}
