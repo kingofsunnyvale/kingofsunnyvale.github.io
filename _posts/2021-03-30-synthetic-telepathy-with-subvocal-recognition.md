@@ -1,5 +1,5 @@
 ---
-title: "Synthetic Telepathy with Subvocal Recognition @ NeuroTechSC"
+title: "Synthetic Telepathy with Subvocal Recognition"
 date: 2021-03-30 12:00:00 -0700
 redirect_to: https://openbci.com/community/synthetic-telepathy-with-subvocal-recognition-neurotechsc/
 ---
