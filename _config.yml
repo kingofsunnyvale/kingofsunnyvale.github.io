@@ -1,5 +1,5 @@
 title: Avneesh Muralitharan
-description: Personal site & blog
+description: Personal site & selected work
 url: "https://kingofsunnyvale.com"   # ← CNAME
 baseurl: ""                          # site served from repo root
 markdown: kramdown
