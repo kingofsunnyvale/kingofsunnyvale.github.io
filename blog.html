@@ -9,7 +9,7 @@ permalink: /blog/
     {% assign local_url = post.url | relative_url %}
     <li>
       <a href="{{ post.redirect_to | default: local_url | escape }}"
-         class="underline hover:text-blue-600 text-xl font-medium">
+         class="underline hover:text-blue-600 text-xl">
         {{ post.title }}
       </a><br>
       <span class="text-gray-500 text-sm">
